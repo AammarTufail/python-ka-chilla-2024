@@ -33,8 +33,13 @@ Once you have installed GitBash and Miniconda, you need to set up Conda in GitBa
 
 ```bash
 conda init bash
+# if it do not work try it with full path
+~/miniconda3/Scripts/conda.exe init bash
 ```
-
+```bash
+# if it do not work try it with full path
+~/miniconda3/Scripts/conda.exe init bash
+```
 This will set up Conda in GitBash so that you can use it to manage your Python environments.
 
 > ## Step 4: Test Conda in GitBash
